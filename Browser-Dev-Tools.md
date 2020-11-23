@@ -14,6 +14,6 @@ Da qui possiamo lanciare comandi come se li stessimo scrivendo all'interno della
 
 E' utile sia per eseguire comandi, sia per controllare il flusso del nostro script.
 
-Per stampare una valore in console è necessario scrivere il comando **console.log()**.
+Per stampare un valore in console è necessario scrivere il comando **console.log()**.
 
 
