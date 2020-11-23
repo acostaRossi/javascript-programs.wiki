@@ -1,1 +1,1 @@
-aaa
+Guida pratica al linguaggio Javascript.
