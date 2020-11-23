@@ -16,4 +16,19 @@ JavaScript prevede cinque tipi di dato primitivi:
 * undefined
 e un un tipo di dato complesso, gli oggetti.
 
+Ad esempio come si dichiara una variabile stringa ?
+In Javascript non è necessario specificare che una variabile è di tipo stringa, ma basta semplicemente assegnare un valore tra doppi apici.
+In questo modo l'interprete Javascript automaticamente assegna il tipo String alla variabile stessa.
+
+E se volessimo creare una variabile intera ?
+Basta assegnare un valore intero.
+
+`var numero = 10;`
+
+E per le variabili booleane ?
+
+`var booleana = true;`
+
+
+
 
