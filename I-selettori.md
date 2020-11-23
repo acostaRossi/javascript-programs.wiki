@@ -6,9 +6,9 @@ I più famosi sono:
 
 Permette di recuperare un elemento sfruttando la proprietà id assegnata al tag stesso.
 
-<p id="testo">Hello World</p>
+`<p id="testo">Hello World</p>`
 
-var el = document.getElementById("testo");
+`var el = document.getElementById("testo");`
 
 ### document.getElementsByClassName();
 
