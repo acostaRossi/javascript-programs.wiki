@@ -8,5 +8,12 @@ Nulla vieta però di omettere la keyword var. Tutto funziona lo stesso.
 
 Però non è una buona pratica !
 
+JavaScript prevede cinque tipi di dato primitivi:
+* numeri
+* stringhe
+* booleani
+* null
+* undefined
+e un un tipo di dato complesso, gli oggetti.
 
 
