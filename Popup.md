@@ -28,7 +28,7 @@ Viene visualizzata una finestra di messaggio, l'utente dovrà fare clic su "OK" 
 
 Se l'utente fa clic su "OK", la casella restituisce il valore di input. Se l'utente fa clic su "Annulla", la casella restituisce null.
 
-var person = prompt("Please enter your name", "Harry Potter");
+`var person = prompt("Please enter your name", "Harry Potter");`
 
 `if (person == null || person == "") {`
 
