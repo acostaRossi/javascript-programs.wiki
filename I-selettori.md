@@ -12,5 +12,8 @@ Permette di recuperare un elemento sfruttando la proprietà id assegnata al tag 
 
 ### document.getElementsByClassName();
 
+Permette di recuperare un elemento sfruttando la proprietà class assegnata al tag stesso.
 
 ### document.getElementsByTagName();
+
+Permette di recuperare un elemento sfruttando il tipo di tag dell'elemento.
