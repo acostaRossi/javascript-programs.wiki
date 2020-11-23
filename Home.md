@@ -1,4 +1,4 @@
-# Qual'è la differenza tra l'oggetto **Window **e l'oggetto **Document **?
+# Qual'è la differenza tra l'oggetto Window e l'oggetto Document ?
 
 Quando JavaScript viene eseguito all'interno del browser, l'oggetto Window è l'oggetto globale JavaScript.
 L'oggetto Document è una proprietà dell'oggetto Window.
