@@ -24,13 +24,16 @@ Prova ad aprire la console del browser (F12), digita this e da invio
 
 Come puoi notare this ritorna l'oggetto Window.
 
-Attenzione però, l'uso della keyword this per recuperare l'oggetto Window non è una bona pratica.
+Attenzione però, l'uso della keyword this per recuperare l'oggetto Window non è una buona pratica.
 
 Proviamo adesso a recuperare l'oggetto Document.
 
 ![](https://github.com/acostaRossi/javascript-programs/blob/main/guida/images/2.PNG)
 
 Come si può notare tutti e 3 i comandi eseguiti hanno prodotto lo stesso risultato, ovvero hanno ritornato l'oggetto Document.
+
+La buona prassi ad ogni modo prevede di richiamare l'oggetto Document direttamente tramite la keyword document senza quindi il prefisso Window o this.
+
 
 
 
