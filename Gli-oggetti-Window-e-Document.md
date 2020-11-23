@@ -16,3 +16,11 @@ Invece di scrivere Window.setTimeout, puoi semplicemente scrivere setTimeout.
 
 Lo stesso vale per Document, invece di Window.document, puoi semplicemente scrivere document.
 
+Quando utilizziamo la keyword this ci stiamo riferendo all'oggetto Window.
+
+Prova ad aprire la console del browser (F12), digita this e da invio
+
+![](https://github.com/acostaRossi/javascript-programs/blob/main/guida/images/1.PNG)
+
+
+
