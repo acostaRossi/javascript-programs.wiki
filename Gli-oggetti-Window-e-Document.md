@@ -22,5 +22,13 @@ Prova ad aprire la console del browser (F12), digita this e da invio
 
 ![](https://github.com/acostaRossi/javascript-programs/blob/main/guida/images/1.PNG)
 
+Come puoi notare this ritorna l'oggetto Window.
+
+Proviamo adesso a recuperare l'oggetto Document.
+
+![](https://github.com/acostaRossi/javascript-programs/blob/main/guida/images/2.PNG)
+
+Come si può notare tutte e 3 i comandi eseguiti hanno prodotto lo stesso risultato, ovvero hanno ritornato l'oggetto Document.
+
 
 
