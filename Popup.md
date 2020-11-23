@@ -13,9 +13,13 @@ Se l'utente fa clic su "OK", la casella restituisce true
 Se l'utente fa clic su "Annulla", la casella restituisce false.
 
 `if (confirm("Press a button!")) {`
+
   `txt = "You pressed OK!";`
+
 `} else {`
+
   `txt = "You pressed Cancel!";`
+
 `}`
 
 ### Prompt Box
@@ -27,8 +31,12 @@ Se l'utente fa clic su "OK", la casella restituisce il valore di input. Se l'ute
 var person = prompt("Please enter your name", "Harry Potter");
 
 `if (person == null || person == "") {`
+
   `txt = "User cancelled the prompt.";`
+
 `} else {`
+
   `txt = "Hello " + person + "! How are you today?";`
+
 `}`
 
