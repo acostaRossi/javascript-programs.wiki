@@ -1,4 +1,4 @@
-Per dichiarare una variabile è buona norma utilizzare la keyword var prima del nome.
+Per dichiarare una variabile è buona norma utilizzare la keyword **var** prima del nome.
 
 `var hello = "Hello World";`
 
@@ -9,12 +9,12 @@ Nulla vieta però di omettere la keyword var. Tutto funziona lo stesso.
 Però non è una buona pratica !
 
 JavaScript prevede cinque tipi di dato primitivi:
-* numeri
-* stringhe
-* booleani
-* null
-* undefined
-e un un tipo di dato complesso, gli oggetti.
+* **numeri**
+* **stringhe**
+* **booleani**
+* **null**
+* **undefined**
+e un un tipo di dato complesso, gli **oggetti**.
 
 Ad esempio come si dichiara una variabile stringa ?
 
@@ -25,6 +25,7 @@ In questo modo l'interprete Javascript automaticamente assegna il tipo String al
 `var hello = "Hello World";`
 
 E se volessimo creare una variabile intera ?
+
 Basta assegnare un valore intero.
 
 `var numero = 10;`
