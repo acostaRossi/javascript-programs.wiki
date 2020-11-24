@@ -44,5 +44,17 @@ E per le variabili booleane ?
 var booleana = true;
 ```
 
+E' importante notare che una variabile inizialmente stringa puo' diventare intera se le assegnamo un valore tra doppi apici.
+
+Vediamo un esempio:
+```javascript
+// dichiaro e inizializzo la variabile come string
+var hello = "Hello";
+// assegno un valore numerico e la variabile diventa cosi' intera
+hello = 15;
+// assegno un valore booleano e la variabile infine e' boolean
+hello = true;
+```
+
 
 
