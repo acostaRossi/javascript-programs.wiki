@@ -1,10 +1,14 @@
 Per dichiarare una variabile è buona norma utilizzare la keyword **var** prima del nome.
 
-`var hello = "Hello World";`
+```javascript
+var hello = "Hello World";
+```
 
 Nulla vieta però di omettere la keyword var. Tutto funziona lo stesso.
 
-`hello = "Hello World";`
+```javascript
+hello = "Hello World";
+```
 
 Però non è una buona pratica !
 
@@ -22,18 +26,23 @@ In Javascript non è necessario specificare che una variabile è di tipo stringa
 
 In questo modo l'interprete Javascript automaticamente assegna il tipo String alla variabile stessa.
 
-`var hello = "Hello World";`
+```javascript
+var hello = "Hello World";
+```
 
 E se volessimo creare una variabile intera ?
 
 Basta assegnare un valore intero.
 
-`var numero = 10;`
+```javascript
+var numero = 10;
+```
 
 E per le variabili booleane ?
 
-`var booleana = true;`
-
+```javascript
+var booleana = true;
+```
 
 
 
