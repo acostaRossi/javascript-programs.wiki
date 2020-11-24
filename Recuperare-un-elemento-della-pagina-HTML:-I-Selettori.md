@@ -9,7 +9,7 @@ Permette di recuperare un elemento sfruttando la proprietà id assegnata al tag 
 ```javascript
 <p id="testo">Hello World</p>
 
-var el = document.getElementById("testo");
+var element = document.getElementById("testo");
 ```
 
 ### document.getElementsByClassName();
@@ -19,7 +19,7 @@ Permette di recuperare un elemento sfruttando la proprietà class assegnata al t
 ```javascript
 <p class="paragrafo">Hello World</p>
 
-var el = document.getElementsByClass("paragrafo");
+var elements = document.getElementsByClass("paragrafo");
 ```
 
 ### document.getElementsByTagName();
@@ -29,5 +29,5 @@ Permette di recuperare un elemento sfruttando il tipo di tag dell'elemento.
 ```javascript
 <p>Hello World</p>
 
-var el = document.getElementsByTagName("p");
+var elements = document.getElementsByTagName("p");
 ```
