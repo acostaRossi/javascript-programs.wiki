@@ -16,6 +16,7 @@ L’HTML, infatti, permette di aggiungere agli elementi di una pagina HTML i ges
 
 ```
 <button onclick="document.getElementById('console').innerHTML = 'Saluti da Javascript'">Saluta</button>
+
 <p id="console"></p>
 ```
 
