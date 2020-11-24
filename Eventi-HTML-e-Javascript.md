@@ -27,3 +27,30 @@ Gli eventi disponibili sono veramente tanti, ma per ricordare almeno quelli più
 * ogni volta che una pagina viene chiusa (onunload);
 * quando un elemento viene cliccato (onclick);
 * quando il contenuto di un elemento di input cambia (onchange).
+
+I modi con cui associare l’esecuzione di codice Javascript con gli eventi, anch’essi sono vari:
+* con un gestore di evento HTML che esegue codice Javascript direttamente;
+* con un gestore di evento HTML che chiama una funzione Javascript;
+* assegnando la funzione di gestione di evento agli elementi HTML.
+
+```html
+<button onclick="alert('Saluti da Javascript')">Messaggio</button>
+```
+
+```javascript
+<button onclick="messaggio()">Messaggio</button>
+<script type="text/javascript">
+function messaggio(){
+    alert('Saluti da Javascript'):
+}
+</script>
+```
+
+```javascript
+<button onclick="messaggio()" id="pulsante">Messaggio</button>
+<script type="text/javascript">
+document.getElementById("pulsante").onclick = function() {
+    alert("Saluti!");
+}
+</script>
+```
