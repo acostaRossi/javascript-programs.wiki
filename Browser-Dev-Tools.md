@@ -16,6 +16,6 @@ E' utile sia per eseguire comandi, sia per controllare il flusso del nostro scri
 
 Per stampare un valore in console è necessario scrivere il comando **console.log()**.
 
-'''
+```javascript
 console.log("Hello World")
-'''
+```
