@@ -1,4 +1,4 @@
-Ogni browser mette a disposizione degli strumenti per lo sviluppatore.
+Ogni browser mette a disposizione una serie di strumenti per lo sviluppatore.
 
 Per visualizzare i Dev Tools è necessario premere F12.
 
