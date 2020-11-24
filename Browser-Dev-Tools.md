@@ -8,7 +8,7 @@ La sezione **Elements** permette di ispezionare il DOM della pagina HTML e nella
 
 ![](https://github.com/acostaRossi/javascript-programs/blob/main/guida/images/3.PNG)
 
-La sezione **Console** è una console che permette di interagire via Javascript con la pagina HTML.
+La sezione **Console** è una console che permette di interagire via Javascript.
 
 Da qui possiamo lanciare comandi come se li stessimo scrivendo all'interno della nostro file HTML.
 
