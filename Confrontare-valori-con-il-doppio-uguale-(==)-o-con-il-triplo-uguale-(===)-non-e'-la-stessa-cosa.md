@@ -1,3 +1,5 @@
+C'e' un enorme differenza tra usare il doppio e il triplo uguale per confrontare variabili in Javascript.
+
 ### Doppio uguale (==)
 Se confrontiamo due variabili con il doppio uguale (==), non viene controllato che siano dello stesso tipo ma solo che abbiano lo stesso contenuto.
 
