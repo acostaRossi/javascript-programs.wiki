@@ -20,3 +20,10 @@ L’HTML, infatti, permette di aggiungere agli elementi di una pagina HTML i ges
 <p id="console"></p>
 ```
 
+Nell’esempio di sopra è stato inserito un gestore dell’evento “click del bottone” che, quando il bottone viene cliccato, manda in esecuzione l’istruzione Javascript ad esso assegnata, ossia l’inserimento della stringa dei saluti nel paragrafo con id=’console’.
+
+Gli eventi disponibili sono veramente tanti, ma per ricordare almeno quelli più utilizzati, diciamo che grazie al meccanismo degli eventi è possibile far fare qualcosa a Javascript nei seguenti casi più tipici:
+* ogni volta che una pagina viene caricata (onload);
+* ogni volta che una pagina viene chiusa (onunload);
+* quando un elemento viene cliccato (onclick);
+* quando il contenuto di un elemento di input cambia (onchange).
