@@ -4,6 +4,8 @@ Quando JavaScript viene eseguito all'interno del browser, l'oggetto **Window** �
 
 L'oggetto **Document** invece è una proprietà dell'oggetto Window.
 
+![](https://github.com/acostaRossi/javascript-programs/blob/main/guida/images/5.PNG)
+
 L'oggetto **Window** rappresenta la finestra del browser.
 
 L'oggetto **Document** rappresenta il documento HTML caricato in quella finestra.
