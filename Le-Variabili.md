@@ -10,7 +10,7 @@ Nulla vieta però di omettere la keyword var. Tutto funziona lo stesso.
 hello = "Hello World";
 ```
 
-Però non è una buona pratica !
+Però non è una buona pratica ! `#f03c15`
 
 JavaScript prevede cinque tipi di dato primitivi:
 * **numeri**
