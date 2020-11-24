@@ -14,7 +14,7 @@ Con l’accoppiata HTML-Javascript, è possibile associare l’esecuzione di ist
 
 L’HTML, infatti, permette di aggiungere agli elementi di una pagina HTML i gestori di evento, a cui è possibile assegnare l’esecuzione di istruzioni Javascript.
 
-```
+```javascript
 <button onclick="document.getElementById('console').innerHTML = 'Saluti da Javascript'">Saluta</button>
 
 <p id="console"></p>
