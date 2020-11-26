@@ -8,15 +8,23 @@ Come sappiamo i tipi di dato fondamentali sono:
 Per convertire un valore 
 da boolean a number 
 
+```javascript
 Number(true);
+```
 
+```javascript
 Number(false);
+```
 
 oppure da string a number si utilizza:
 
+```javascript
 Number("1");
+```
 
 Se pero' vogliamo convertire in numero intero possiamo utilizzare:
 
+```javascript
 parseInt("1");
+```
 
