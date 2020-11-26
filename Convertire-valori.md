@@ -28,3 +28,24 @@ Se pero' vogliamo convertire in numero intero possiamo utilizzare:
 parseInt("1");
 ```
 
+Viceversa possiamo convertire da number a string in questo modo:
+
+```javascript
+var num = 15;
+var n = num.toString();
+```
+
+oppure semplicemente con
+
+```javascript
+var num = 15;
+var n = "" + num;
+```
+
+Per convertire da boolean a string:
+
+```javascript
+var bool = true;
+var x = bool.toString();
+```
+
