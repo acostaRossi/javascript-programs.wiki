@@ -24,3 +24,6 @@ var hello = "10";
 
 console.log(booleana === hello); // false perche' hanno lo stesso contenuto ma non sono dello stesso tipo
 ```
+
+![](https://github.com/acostaRossi/javascript-programs/blob/main/guida/images/7.PNG)
+
