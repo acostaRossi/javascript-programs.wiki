@@ -26,7 +26,7 @@ si potrebbe utilizzare anche la sintassi seguente che pero' e' obsoleta.
 Creare un file .js e poi richiamare il file stesso in questo modo:
 
 ```javascript
-<script type='text/javascript' language='javascript' src='pathFile/nomefile.js'></script>
+<script type="text/javascript" src="pathFile/nomefile.js"></script>
 ```
 
 nomefile.js
