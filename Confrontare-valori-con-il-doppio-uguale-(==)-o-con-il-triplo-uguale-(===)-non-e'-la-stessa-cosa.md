@@ -22,7 +22,7 @@ var hello = "10";
 
 // confronto con il triplo uguale
 
-console.log(booleana === hello); // false perche' hanno lo stesso contenuto ma non sono dello stesso tipo
+console.log(numero === hello); // false perche' hanno lo stesso contenuto ma non sono dello stesso tipo
 ```
 
 E' utile simulare in console il confronto di variabili di vario tipo come mostrato di seguito.
