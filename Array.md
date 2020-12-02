@@ -58,3 +58,11 @@ var removedItem = fruits.splice(pos, 1); // this is how to remove an item
 var shallowCopy = fruits.slice(); // this is how to make a copy
 // ["Strawberry", "Mango"]
 ```
+
+### Loop di un Array
+```javascript
+var fruits = ["Apple", "Banana"];
+for(var i=0; i<fruits.length; i++) {
+  console.log(fruits[i]);
+}
+```
