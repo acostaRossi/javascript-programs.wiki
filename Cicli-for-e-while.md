@@ -15,7 +15,16 @@ for ([espressioneIniziale]; [condizione]; [incremento]) {
 ```
 
 ```javascript
+// esempio con incremento di 1 ad ogni iterazione
 for(var i=0; i<5; i++) {
+  console.log(i);
+  alert(i);
+}
+```
+
+```javascript
+// esempio con incremento di 2 ad ogni iterazione
+for(var i=0; i<5; i=i+2) {
   console.log(i);
   alert(i);
 }
@@ -30,7 +39,12 @@ for(var i=0; i<5; i++) {
 
 ```
 
-
 ## Ciclo while
 
+```javascript
 
+```
+
+```javascript
+
+```
