@@ -32,19 +32,33 @@ for(var i=0; i<5; i=i+2) {
 
 ## Ciclo do ... while
 ```javascript
-
+do {
+  istruzione1;
+  istruzione2;
+}
+while (condizione);
 ```
 
 ```javascript
-
+var i = 0;
+do {
+  i += 1;
+  console.log(i);
+} while (i < 5);
 ```
 
 ## Ciclo while
 
 ```javascript
-
+while (condizione) {
+  istruzione1;
+  istruzione2;
+}
 ```
 
 ```javascript
-
+var n = 0;
+while (n < 3) {
+  n++;
+}
 ```
