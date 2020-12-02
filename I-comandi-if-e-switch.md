@@ -22,16 +22,19 @@ switch (espressione) {
 
 L'istruzione if esegue un'istruzione se una condizione specificata è vera. Se la condizione è falsa, è possibile eseguire un'altra istruzione.
 ```javascript
-if (condition1)
-  statement1
-else if (condition2)
-  statement2
-else if (condition3)
-  statement3
-...
-else
-  statementN
-```
+if (condition1) {
+  // statement1
+}
+else if (condition2) {
+  // statement2
+}
+else if (condition3) {
+  // statement3
+}
+else {
+  // statementN
+}
+
 
 
 
