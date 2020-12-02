@@ -62,3 +62,34 @@ while (n < 3) {
   n++;
 }
 ```
+
+## Istruzione break
+
+Utilizzare l'istruzione break per terminare un ciclo, uno switch o in congiunzione con un'istruzione etichettata.
+```javascript
+// termina il ciclo se i = 3
+for (var i = 0; i < 5; i++) {
+  if (i == 3) {
+    break;
+  }
+  alert(i);
+}
+```
+
+## Istruzione continue
+Utilizzare l'istruzione continue per saltare un iterazione e passare alla successiva.
+
+Puo' essere utilizzato sia nei cicli while, do ... while e for.
+
+```javascript
+// salta l'iterazione se i = 3
+for (var i = 0; i < 5; i++) {
+  if (i == 3) {
+    continue;
+  }
+  alert(i);
+}
+```
+
+
+
