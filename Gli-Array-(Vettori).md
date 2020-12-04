@@ -10,7 +10,7 @@ Notiamo che se la dimensione è n, l’indice parte da 0 e arriva a n-1.
 ```javascript
 var fruits = ["Apple", "Banana"];
 // oppure
-var fruits = new Array("Apple", "Banana"]);
+var fruits = new Array("Apple", "Banana");
 // oppure
 var fruits = new Array(2);
 ```
