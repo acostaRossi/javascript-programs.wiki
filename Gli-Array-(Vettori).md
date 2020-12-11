@@ -66,3 +66,22 @@ for(var i=0; i<fruits.length; i++) {
   console.log(fruits[i]);
 }
 ```
+
+## Arrays multidimensionali
+```javascript
+Var vettoreMatrice = [["A1", "A2","A3"], ["B1", "B2","B3"], ["C1", "C2","C3"]];
+```
+
+### Loop di una matrice
+```javascript
+for(var i=0; i<vettoreMatrice.length; i++) {
+  for(var y=0; y<vettoreMatrice[i].length; y++) {
+    console.log(vettoreMatrice[i][y]);
+  }
+}
+```
+
+
+
+
+
