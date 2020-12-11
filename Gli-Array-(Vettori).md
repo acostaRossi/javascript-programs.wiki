@@ -68,6 +68,9 @@ for(var i=0; i<fruits.length; i++) {
 ```
 
 ## Arrays multidimensionali
+
+![](https://github.com/acostaRossi/javascript-programs/blob/main/guida/images/10.PNG)
+
 ```javascript
 Var vettoreMatrice = [["A1", "A2","A3"], ["B1", "B2","B3"], ["C1", "C2","C3"]];
 ```
