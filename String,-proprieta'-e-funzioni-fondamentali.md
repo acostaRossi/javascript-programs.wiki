@@ -1,0 +1,1 @@
+[Guida pdf](https://github.com/acostaRossi/javascript-programs/blob/main/guida/String_Properties_And_Functions_In_Javascript.pdf)
